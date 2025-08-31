@@ -1,0 +1,18 @@
+# Core deep learning
+torch==2.1.2
+torchvision==0.16.2
+torchtext==0.16.2
+timm>=0.9.2
+
+# Data processing & augmentations
+albumentations[imgaug]>=1.4.3
+opencv-python>=4.8.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# API
+fastapi>=0.110.0
+uvicorn>=0.29.0
+
+# Utils
+python-multipart>=0.0.6   # for file uploads in FastAPI
